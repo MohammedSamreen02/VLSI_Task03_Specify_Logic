@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"T01-T07=0, T08=1, T09-T16=0","T01-T07=0, T08=1, T09-T16=0",PASS,"Verified in simulation_log.txt (all 16 practice-data.csv cases matched)"
+T02,Missing or empty input,"out=x when input_a=x (rst=0, en=1, b=1)","out=x",PASS,"Verified in simulation_log.txt (VAL_T02 shows unknown propagation without crashing)"
+T03,Constraint violation,"out=x when input_a=z (floating/non-binary input)","out=x",PASS,"Verified in simulation_log.txt (VAL_T03 flags invalid non-2-state input)"
